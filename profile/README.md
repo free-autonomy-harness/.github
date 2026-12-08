@@ -10,4 +10,6 @@ chips:
 -written and works on free ai models
 -ideas taken and implemented from Harness², MetaEvo
 
+more details inside
+
 
